@@ -25,5 +25,5 @@ rm -rf ~/.m2/repository/com/vmware/gemfire
 #### mvn dependency tree
 
 ```
-mvn dependency:tree
+mvn dependency:tree -s settings.xml -U
 ```
