@@ -13,3 +13,17 @@ export BROADCOM_TOKEN="YOUR-ENTEPRIESE-SPRING-TOKEN"
 ```
 mvn clean package -s settings.xml -U  
 ```
+
+
+#### clean up 
+
+```
+rm -rf ~/.m2/repository/com/vmware/gemfire
+```
+
+
+#### mvn dependency tree
+
+```
+mvn dependency:tree
+```
