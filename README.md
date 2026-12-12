@@ -6,7 +6,6 @@ Spring Enterprise: [https://techdocs.broadcom.com/us/en/truesource-software/plat
 
 
 
-
 #### Setup the required creds
 
 ```
@@ -36,12 +35,15 @@ mvn dependency:tree -s settings.xml -U
 ```
 
 
+##### debug checks
 
 ```
 mvn dependency:resolve -s settings.xml -Dmaven.repo.local=./test-repo
 
 mvn dependency:tree -s settings.xml -Dmaven.repo.local=./test-repo
 ```
+
+#### Validating the libs
 
 ```
 for lib in \                                                         
@@ -66,6 +68,7 @@ done
 
 ```
 
+#### Testing app comilation with local and remote repos
 
 ```
 rm -rf /tmp/test-m2 && mvn clean package -s settings.xml -Dmaven.repo.local=/tmp/test-m2
@@ -73,4 +76,9 @@ rm -rf /tmp/test-m2 && mvn clean package -s settings.xml -Dmaven.repo.local=/tmp
 
 ```
  rm -rf /tmp/test-m2 && mvn clean package -s settings-local.xml -Dmaven.repo.local=/tmp/test-m2
+```
+
+
+```
+podman compose up
 ```
