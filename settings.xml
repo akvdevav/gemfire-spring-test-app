@@ -39,6 +39,13 @@
 			<username>${env.BROADCOM_USER}</username>
 			<password>${env.BROADCOM_TOKEN}</password>
 		</server>
+
+         <!-- <server>
+            <id>local-jfrog</id>
+            <username>admin</username>
+            <password>password</password>
+        </server> -->
+
 	</servers>
 
     

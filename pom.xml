@@ -15,45 +15,16 @@
 	</parent>
 	
 	<dependencies>
-		<dependency>
-			<groupId>org.springframework.boot</groupId>
-			<artifactId>spring-boot-starter</artifactId>
-		</dependency>
+	<dependency>
+		<groupId>org.springframework.boot</groupId>
+		<artifactId>spring-boot-starter</artifactId>
+	</dependency>
+    <dependency>
+        <groupId>com.vmware.gemfire</groupId>
+        <artifactId>gemfire-core</artifactId>
+        <version>10.3.2</version>
+    </dependency>
+</dependencies>
 
-		<!-- GemFire Dependencies
-		<dependency>
-			<groupId>com.vmware.gemfire</groupId>
-			<artifactId>spring-boot-3.1-gemfire-10.0</artifactId>
-			<version>10.3.2</version>
-		</dependency>
-		<dependency>
-			<groupId>com.vmware.gemfire</groupId>
-			<artifactId>gemfire-core</artifactId>
-			<version>10.3.2</version>
-		</dependency>
-		<dependency>
-			<groupId>com.vmware.gemfire</groupId>
-			<artifactId>gemfire-cq</artifactId>
-			<version>10.3.2</version>
-		</dependency> -->
-
-		<!-- GemFire Dependencies -->
-		<dependency>
-			<groupId>com.vmware.gemfire</groupId>
-			<artifactId>spring-boot-3.1-gemfire-10.0</artifactId>
-			<version>1.0.0</version> 
-		</dependency>
-		<dependency>
-			<groupId>com.vmware.gemfire</groupId>
-			<artifactId>gemfire-core</artifactId>
-			<version>10.3.2</version>
-		</dependency>
-		<dependency>
-			<groupId>com.vmware.gemfire</groupId>
-			<artifactId>gemfire-cq</artifactId>
-			<version>10.3.2</version>
-		</dependency>
-
-
-	</dependencies>
+	
 </project>
